@@ -150,5 +150,6 @@ CodePilot — 多模型 AI Agent 桌面客户端，基于 Electron + Next.js。
 - `docs/handover/` — 技术交接文档（架构、数据流、设计决策）
 - `docs/insights/` — 产品思考文档（用户问题、设计理由、趋势洞察）
 - `docs/research/` — 调研文档（技术方案、可行性分析）
+- `docs/security-platform/` — 软件供应链安全 Agent 平台（PRD + 技术设计 + 执行计划），以该目录 README.md 为索引源
 
 **检索前先读对应目录的 README.md；增删文件后更新索引。**
